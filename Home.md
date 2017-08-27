@@ -1,7 +1,7 @@
 ![](https://github.com/raulsl9522/Equipo-Vivanco-Administracion-de-servidores/blob/master/servidores%20en%20una%20red%20corporativa.png?raw=true)
 
-### ### ### ### # ### # ¿QUE ES UN SERVIDOR?
-PRANKEBY!!..
+# ¿QUE ES UN SERVIDOR?
+
 ## ## ## SERVIDOR A NIVEL SOFTWARE:
 
 En informática, un servidor es un tipo de software que realiza ciertas tareas en nombre de los usuarios. El término servidor ahora también se utiliza para referirse al ordenador físico en el cual funciona ese software, una máquina cuyo propósito es proveer datos de modo que otras máquinas puedan utilizar esos datos.
