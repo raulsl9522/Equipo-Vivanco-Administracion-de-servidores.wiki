@@ -1,6 +1,6 @@
-# ### # ¿QUE ES UN SERVIDOR?
+### ### ### ### ### # ### # ¿QUE ES UN SERVIDOR?
 
-## SERVIDOR A NIVEL SOFTWARE:
+## ## ## SERVIDOR A NIVEL SOFTWARE:
 
 En informática, un servidor es un tipo de software que realiza ciertas tareas en nombre de los usuarios. El término servidor ahora también se utiliza para referirse al ordenador físico en el cual funciona ese software, una máquina cuyo propósito es proveer datos de modo que otras máquinas puedan utilizar esos datos.
 Este uso dual puede llevar a confusión. Por ejemplo, en el caso de un servidor web, este término podría referirse a la máquina que almacena y maneja los sitios web, y en este sentido es utilizada por las compañías que ofrecen hosting o hospedaje. Alternativamente, el servidor web podría referirse al software, como el servidor de http de Apache, que funciona en la máquina y maneja la entrega de los componentes de los páginas web como respuesta a peticiones de los navegadores de los clientes.
