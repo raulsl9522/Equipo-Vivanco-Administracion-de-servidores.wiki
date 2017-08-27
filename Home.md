@@ -1,4 +1,6 @@
-![](https://github.com/raulsl9522/Equipo-Vivanco-Administracion-de-servidores/blob/master/servidores%20en%20una%20red%20corporativa.png?raw=true)### ### ### ### ### # ### # ¿QUE ES UN SERVIDOR?
+![](https://github.com/raulsl9522/Equipo-Vivanco-Administracion-de-servidores/blob/master/servidores%20en%20una%20red%20corporativa.png?raw=true)
+
+![](Equipo-Vivanco-Administracion-de-servidores/servidores en una red corporativa.png )### ### ### ### ### # ### # ¿QUE ES UN SERVIDOR?
 PRANKEBY!!..
 ## ## ## SERVIDOR A NIVEL SOFTWARE:
 
