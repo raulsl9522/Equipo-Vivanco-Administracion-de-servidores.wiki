@@ -26,20 +26,23 @@ Existen gran cantidad de tipos de servidores o roles que estos pueden desempeña
 El servidor dedicado es aquel que se encarga exclusivamente de atender solicitudes de los equipos clientes. Existen distintos servidores dependiendo de las funciones que estos vayan a desempeñar: servidor de archivo, que almacena y distribuye información, servidor de correo, aquel que sirve para gestionar las comunicaciones mediante el correo electrónico de la empresa así como para su almacenamiento, o servidor de fax, cuya función es la gestión de los envíos y recepciones de este tipo de comunicación.
 El servidor actúa como el gran cerebro del sistema informático de la empresa, pues constituye el elemento capaz de albergar la información necesaria para el funcionamiento de cada departamento. El server tiene una gran utilidad en el funcionamiento de la empresa, ya que es capaz de llevar a cabo funciones tanto de carácter físico (funcionamiento de las máquinas y los aparatos necesarios para la actividad empresarial) como a nivel de información, ya que registra, alberga y envía la información que los distintos clientes le van solicitando.
 
-# TIPOS DE SERVIDORES
+### TIPOS DE SERVIDORES
 
-## PROXY: 
+### PROXY: 
 Es un programa u ordenador que hace de intermediario entre dos ordenadores.Un servidor proxy (cuya traducción literal es “representante“) es una interfaz de comunicación en una red que actúa como mediadora entre dos sistemas informáticos. La tarea básica de un servidor proxy es hacerse cargo, como delegado, de las peticiones de los clientes en un servidor y de transmitirlas con la dirección IP adecuada al ordenador de destino. En este tipo de comunicación no existe una conexión directa entre el remitente y el destinatario. En ocasiones, ni el sistema al que se le hacen las peticiones ni el ordenador de destino saben que hay un proxy de por medio. Los servidores proxy pueden funcionar en dos sentidos. Por un lado, un proxy de reenvío (forward proxy) sirve para proteger a una red cliente frente a influencias de Internet. Si el sistema de destino, por ejemplo, un servidor web, está protegido por medio de un servidor proxy intercalado, se puede hablar en este caso de un proxy inverso
 
-DNS: 
+### DNS: 
 son las siglas de Domain Name System. Es un sistema por el que se asocia una información con un nombre de dominio. El ejemplo más claro es cuando introducimos una ruta url en nuestro navegador de Internet del tipo http://www.ejemplo.com. Una vez hemos introducido esta ruta, dicha información es enviada a un servidor DNS que lo que hace es determinar en qué lugar se encuentra esa página web alojada y nos conecta con ella.
-WEB:
+
+### WEB:
  el término web va asociado a Internet, donde los usuarios utilizan sus navegadores web para visitar sitios web, que básicamente se componen de páginas web donde los usuarios pueden acceder a informaciones con texto, vídeos, imágenes, etc. y navegan a través de enlaces o hipervínculos a otras webs.
-FTP:
+### FTP:
 Acrónimo de File Transfer Protocol o Protocolo de transferencia de archivos. Es un protocolo utilizado para la transferencia de archivos entre un cliente y un servidor, permitiendo al cliente descargar el archivo desde el servidor o al servidor recibir un archivo enviado desde un cliente. Por defecto FTP no lleva ningún tipo de encriptación permitiendo la máxima velocidad en la transferencia de los archivos, pero puede presentar problemas de seguridad, por lo que muchas veces se utiliza SFTP que permite un servicio de seguridad encriptado.
-SERVIDORES DE APLICACIONES (APPLICATION SERVERS): 
+
+## SERVIDORES DE APLICACIONES (APPLICATION SERVERS): 
 Designados a veces como un tipo de middleware (software que conecta dos aplicaciones), los servidores de aplicaciones ocupan una gran parte del territorio entre los servidores de bases de datos y el usuario, y a menudo los conectan.
-SERVIDORES DE CHAT (CHAT ): 
+
+## SERVIDORES DE CHAT (CHAT ): 
 Los servidores de chat permiten intercambiar información a una gran cantidad de usuarios ofreciendo la posibilidad de llevar a cabo discusiones en tiempo real.
 SERVIDORES DE FAX (FAX SERVERS): 
 Un servidor de fax es una solución ideal para organizaciones que tratan de reducir el uso del teléfono pero necesitan enviar documentos por fax.
