@@ -59,46 +59,66 @@ Una vez que se termina de bootear la USB, lo que se hace es reiniciar y entrar a
 NOTA: para entrar a la BIOS depende de la marca.
 
 Comienza el proceso de instalación, se selecciona el idioma que se va instalar.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image036.jpg)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image038.jpg)
 
 Y se da click en “Siguiente”.
- 
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image040.jpg)
+
 Aquí solo se da click en “Instalar Ahora”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image042.jpg)
  
 Manda un mensaje de que “El programa de instalación se està iniciando”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image044.jpg)
  
 Aquí muestra las opciones de instalaciòn que se pueden seleccionar.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image046.jpg)
  
 Se selecciona la última opción, para que se instale Windows Server en modo gráfico, y se da click en “Siguiente”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image048.jpg)
  
 Se Aceptan los términos y se da click en “Siguiente”
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image050.jpg)
  
 Aquì se selecciona la segunda opción, ya que solo se quiere instalar Windows Server, sin tener que conservar ningún archivo ni S.O.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image052.jpg)
  
 Aquí se selecciona la partición que se creó anteriormente, y se da click en “Siguiente”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image054.jpg)
  
 Y aquí ya se comenzarà a instalar Windows Server, solo es cuestión de esperar a que termine de instalar.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image056.jpg)
  
 Se reiniciarà varias veces durante la Instalaciòn.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image058.jpg)
  
 Pero es normal, después iniciará otra vez.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image060.jpg)
  
-Y continuarà con la instalación
+Y continuarà con la instalación.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image062.jpg)
  
-Llega al punto que nos pedirá ingresar una contraseña
+Llega al punto que nos pedirá ingresar una contraseña.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image064.jpg)
  
 Pero la contraseña debe de contener letras mayúsculas y minúsculas, y números.
 *Ingresando contraseña incorrectamente.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image066.jpg)
 
 *Ingresando contraseña correctamente.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image068.jpg)
 
 Aquí dice que para ingresar, presiones Ctrl+Alt+Supr.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image070.jpg)
 
 Se ingresa la contraseña que se asignò anteriormente.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image072.jpg)
 
 Y se iniciarà sesión 
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image074.jpg)
 
 Y como se puede ver, se iniciar correctamente Windows Server.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image076.jpg)
 
 Se muestra el administrador del Servidor.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image078.jpg)
 
