@@ -22,33 +22,44 @@ Se muestra el espacio total del disco duro y del espacio que se puede hacer la p
 ![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image013.png)
  
 Se pone la cantidad de la partición y se da click en “Reducir”. Para ello un consejo es multiplicar los Gigabytes que contendrá la partición, por 1024, ejemplo 100*1024=102400 MB. 
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image008.jpg)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image015.png)
  
 Y se crea la partición.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image009.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image017.png)
  
 Descargamos un programa para bootear la ISO, para ello se hará uso de Rufus, se abre el programa “como administrador”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image019.png)
  
 Y se abrirà Rufus.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image021.png)
 
 Ya una vez que se abrió, la primera opción es donde se selecciona la memoria USB que se bootearà.
 NOTA: Hacer respaldo de lo que contenga la USB que se use, ya que se perderá toda la información que contenga.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image022.png)
  
 De ahì se dirige al icono que tiene un disco y se da click.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image024.png)
+
 Se abrirá una ventana, donde se tiene que buscar la ISO del Windows Server, se busca y se selecciona y se da click en “Abrir”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image026.png)
  
 Y ya solo se da click en “Empezar”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image028.png)
 
 Aquí se advierte, que la USB se formateará esto quiere decir que se borrarà todo su contenido y se da click en “Aceptar”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image030.png)
 
 Y comenzarà el proceso de booteo.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image032.png)
 
 Ya ya solo es cuestión, de esperar a que termine de bootear.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image034.png)
  
 Una vez que se termina de bootear la USB, lo que se hace es reiniciar y entrar a la BIOS para configurar el orden y poner que inicie desde la USB.
 NOTA: para entrar a la BIOS depende de la marca.
 
 Comienza el proceso de instalación, se selecciona el idioma que se va instalar.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image036.jpg)
 
 Y se da click en “Siguiente”.
  
