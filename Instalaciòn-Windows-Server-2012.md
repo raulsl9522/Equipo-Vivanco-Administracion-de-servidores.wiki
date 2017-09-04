@@ -1,9 +1,9 @@
-.--------
-### manual de instalación Windows server:
+###                                INSTALACIÒN WINDOWS SERVER 2012
+
 Se Busca y se abre Panel de Control.
- 
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image001.png)
 Se selecciona “Sistema y Seguridad”.
- 
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image002.png)
 Se selecciona “Crear y formatear particiones del disco duro”.
  
 Se muestra los discos y/o particiones que tiene el Disco Duro.
