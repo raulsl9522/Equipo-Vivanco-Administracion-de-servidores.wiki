@@ -62,29 +62,3 @@ estos son los que admiten al usuario a entrar en una computadora huésped y hace
 
 ### SERVIDOR DE NOTICIAS: 
 Estos servidores trabajan como fuentes que distribuyen y entregan noticias a numerosos grupos de noticias.
-
-
-### MANUAL DE INSTALACIÓN WINDOWS SERVER:
-Se Busca y se abre Panel de Control.
- Se selecciona “Sistema y Seguridad”.
- Se selecciona “Crear y formatear particiones del disco duro”.
- Se muestra los discos y/o particiones que tiene el Disco Duro.
- Se selecciona el disco duro que se particionará.
- Se da click derecho y se selecciona “Reducir Volumen”
- Se muestra el espacio total del disco duro y del espacio que se puede hacer la partición, el espacio es en Megabytes (MB).
- Se pone la cantidad de la partición y se da click en “Reducir”. Para ello un consejo es multiplicar los Gigabytes que contendrá la partición, por 1024, ejemplo 100*1024=102400 MB. 
- Y se crea la partición.
- Descargamos un programa para bootear la ISO, para ello se hará uso de Rufus, se abre el programa “como administrador”.
- Y se abrirà Rufus.
-Ya una vez que se abrió, la primera opción es donde se selecciona la memoria USB que se bootearà.
-NOTA: Hacer respaldo de lo que contenga la USB que se use, ya que se perderá toda la información que contenga.
- De ahì se dirige al icono que tiene un disco y se da click.
-Se abrirá una ventana, donde se tiene que buscar la ISO del Windows Server, se busca y se selecciona y se da click en “Abrir”.
- Y ya solo se da click en “Empezar”.
-Aquí se advierte, que la USB se formateará esto quiere decir que se borrarà todo su contenido y se da click en “Aceptar”.
-Y comenzarà el proceso de booteo.
-Ya ya solo es cuestión, de esperar a que termine de bootear.
- Una vez que se termina de bootear la USB, lo que se hace es reiniciar y entrar a la BIOS para configurar el orden y poner que inicie desde la USB.
-NOTA: para entrar a la BIOS depende de la marca.
-Comienza el proceso de instalación, se selecciona el idioma que se va instalar.
-
