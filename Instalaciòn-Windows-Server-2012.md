@@ -35,25 +35,25 @@ Y se abrirà Rufus.
 
 Ya una vez que se abrió, la primera opción es donde se selecciona la memoria USB que se bootearà.
 NOTA: Hacer respaldo de lo que contenga la USB que se use, ya que se perderá toda la información que contenga.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image022.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image023.png)
  
 De ahì se dirige al icono que tiene un disco y se da click.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image024.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image025.png)
 
 Se abrirá una ventana, donde se tiene que buscar la ISO del Windows Server, se busca y se selecciona y se da click en “Abrir”.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image026.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image027.png)
  
 Y ya solo se da click en “Empezar”.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image028.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image029.png)
 
 Aquí se advierte, que la USB se formateará esto quiere decir que se borrarà todo su contenido y se da click en “Aceptar”.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image030.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image031.png)
 
 Y comenzarà el proceso de booteo.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image032.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image033.png)
 
 Ya ya solo es cuestión, de esperar a que termine de bootear.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image034.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image035.png)
  
 Una vez que se termina de bootear la USB, lo que se hace es reiniciar y entrar a la BIOS para configurar el orden y poner que inicie desde la USB.
 NOTA: para entrar a la BIOS depende de la marca.
