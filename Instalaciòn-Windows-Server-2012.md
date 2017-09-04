@@ -77,4 +77,17 @@ Y continuarà con la instalación
 Llega al punto que nos pedirá ingresar una contraseña
  
 Pero la contraseña debe de contener letras mayúsculas y minúsculas, y números.
+*Ingresando contraseña incorrectamente.
+
+*Ingresando contraseña correctamente.
+
+Aquí dice que para ingresar, presiones Ctrl+Alt+Supr.
+
+Se ingresa la contraseña que se asignò anteriormente.
+
+Y se iniciarà sesión 
+
+Y como se puede ver, se iniciar correctamente Windows Server.
+
+Se muestra el administrador del Servidor.
 
