@@ -40,3 +40,32 @@ Una vez que se termina de bootear la USB, lo que se hace es reiniciar y entrar a
 NOTA: para entrar a la BIOS depende de la marca.
 
 Comienza el proceso de instalación, se selecciona el idioma que se va instalar.
+
+Y se da click en “Siguiente”.
+ 
+Aquí solo se da click en “Instalar Ahora”.
+ 
+Manda un mensaje de que “El programa de instalación se està iniciando”.
+ 
+Aquí muestra las opciones de instalaciòn que se pueden seleccionar.
+ 
+Se selecciona la última opción, para que se instale Windows Server en modo gráfico, y se da click en “Siguiente”.
+ 
+Se Aceptan los términos y se da click en “Siguiente”
+ 
+Aquì se selecciona la segunda opción, ya que solo se quiere instalar Windows Server, sin tener que conservar ningún archivo ni S.O.
+ 
+Aquí se selecciona la partición que se creó anteriormente, y se da click en “Siguiente”.
+ 
+Y aquí ya se comenzarà a instalar Windows Server, solo es cuestión de esperar a que termine de instalar.
+ 
+Se reiniciarà varias veces durante la Instalaciòn.
+ 
+Pero es normal, después iniciará otra vez.
+ 
+Y continuarà con la instalación
+ 
+Llega al punto que nos pedirá ingresar una contraseña
+ 
+Pero la contraseña debe de contener letras mayúsculas y minúsculas, y números.
+
