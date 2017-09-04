@@ -2,21 +2,30 @@
 
 Se Busca y se abre Panel de Control.
 ![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image001.png)
+
 Se selecciona “Sistema y Seguridad”.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image002.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image002.jpg)
+
 Se selecciona “Crear y formatear particiones del disco duro”.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image003.png)
  
 Se muestra los discos y/o particiones que tiene el Disco Duro.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image004.jpg)
  
 Se selecciona el disco duro que se particionará.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image005.png)
  
 Se da click derecho y se selecciona “Reducir Volumen”
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image006.jpg)
  
 Se muestra el espacio total del disco duro y del espacio que se puede hacer la partición, el espacio es en Megabytes (MB).
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image007.png)
  
 Se pone la cantidad de la partición y se da click en “Reducir”. Para ello un consejo es multiplicar los Gigabytes que contendrá la partición, por 1024, ejemplo 100*1024=102400 MB. 
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image008.jpg)
  
 Y se crea la partición.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image009.png)
  
 Descargamos un programa para bootear la ISO, para ello se hará uso de Rufus, se abre el programa “como administrador”.
  
