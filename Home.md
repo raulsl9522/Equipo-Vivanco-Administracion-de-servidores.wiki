@@ -68,6 +68,7 @@ INSTALACIÓN WINDOWS SERVER 2012
 
 
 Se Busca y se abre Panel de Control.
+![](C:\Users\Areli\Pictures\Instalación)
  
 Se selecciona “Sistema y Seguridad”.
  
