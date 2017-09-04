@@ -10,13 +10,13 @@ Se selecciona “Crear y formatear particiones del disco duro”.
 ![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image003.png)
  
 Se muestra los discos y/o particiones que tiene el Disco Duro.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image004.jpg)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image040.jpg)
  
 Se selecciona el disco duro que se particionará.
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image005.png)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image042.png)
  
 Se da click derecho y se selecciona “Reducir Volumen”
-![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image006.jpg)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image044.jpg)
  
 Se muestra el espacio total del disco duro y del espacio que se puede hacer la partición, el espacio es en Megabytes (MB).
 ![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/image007.png)
