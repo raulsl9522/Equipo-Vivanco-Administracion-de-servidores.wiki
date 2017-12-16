@@ -36,7 +36,7 @@ Se dirige al **Disco local C:**, y se da click derecho y se selecciona la opció
 Y se le pone el nombre que desee (en este caso se nombró FTP)
 ![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/013.png)
 
-Se ingresa a la carpeta que se creó, y ahí se crea otra carpeta, con el nombre que desee (en este caso se nombró PRUEBA)
+Se ingresa a la carpeta que se creó, y ahí se crea un archivo comprimido, con el nombre que desee (en este caso se nombró PRUEBA)
 ![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/014.png)
 
 Aquí se ingresa el _Nombre del Sitio FTP_ (en este caso se llamó FTPPRUEBA) y en la opción de _Ruta de Acceso Física_ , se va a seleccionar la carpeta que se creó en el Disco local C:
@@ -89,6 +89,104 @@ Y como se puede ver, la carpeta se ha compartido y los cambios se realizaron con
 
 Y aquí se da click en **Cerrar**
 ![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/031.png)
+
+Se abre el **Símbolo del Sistema**, y se escribe el comando _ipconfig_ , para así saber la IP del servidor, para que el cliente pueda ingresar desde su ordenador.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/032.png)
+
+El Usuario _CLIENTEPC_ , abre **Ejecutar** y escribe la IP del servidor para poder ingresar
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/033.png)
+
+Como se puede ver, pide que ingrese sus credenciales (datos) para poder ingresar, estos datos son los que el servidor le asignó.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/034.png)
+
+El Usuario ingresa sus datos
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/035.png)
+
+Y como se puede ver, el Cliente ya ingresó con sus credenciales (datos), y como se puede ver, aparece la carpeta _FTP_ que se creó en el Servidor.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/036.png)
+
+Y contiene el archivo comprimido llamado _PRUEBA_.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/037.png)
+
+El usuario crea una carpeta llamada _PRUEBAFTPCEBALLOS_
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/038.png)
+
+Se revisa en el Servidor, y se puede ver que efectivamente aparece la carpeta _PRUEBAFTPCEBALLOS_
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/039.png)
+
+En el Servidor, en: **Administrador del servidor>Servidor Local** , se puede ver que la opción: **Escritorio Remoto** está _Deshabilitado_
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/040.png)
+
+Se da click sobre _Deshabilitado_ y abre la siguiente ventana
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/041.png)
+
+Se marca la segunda opción: **Permitir las conexiones remotas a este equipo** , muestra una advertencia, solo se da click en **Aceptar**
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/042.png)
+
+Se da click en la opción **Seleccionar Usuarios..**
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/043.png)
+
+Se da click en **Agregar**
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/044.png)
+
+Se da click en **Opciones Avanzadas**
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/045.png)
+
+Se da click en **Buscar Ahora**
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/046.png)
+
+Aquí se buscan los usuarios que podrán tener acceso remoto, en este caso solo se selecciona el Usuario: _CLIENTE_
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/047.png)
+
+Se puede ver que se agregó en el espació en blanco, se da click en Aceptar
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/048.png)
+
+Y como se puede ver, ya aparace el Usuario que tendrá acceso remoto
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/049.png)
+
+Se da click en **Aceptar**
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/050.png)
+
+Aquí se da click en Aplicar, para aplicar todos los cambios 
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/051.png)
+
+El usuario abre la herramienta **Conexión a Escritorio Remoto** que ya trae el Sistema Operativo
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/052.png)
+
+Aquí debe de ingresar la IP del servidor, y las credenciales con las que iniciará sesión
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/053.png)
+
+Se puede ver que a ingresado 
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/054.png)
+
+Aquí ya ha cargado el entorno del Servidor al Cliente.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/055.png)
+
+Por medio del Acceso Remoto el Usuario Crea un Archivo de texto (.txt) llamado: _PRUEBA ACCESO REMOTO_
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/056.png)
+
+El Usuario vuelve a su entorno normal, y se puede ver que efectivamente se ha creado correctamente el archivo de texto (.txt)
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/057.png)
+
+Y ahora el Servidor Verifica en su entorno que efectivamente ahí está el archivo que creó el Usuario.
+![](https://github.com/FerVivanco/Equipo-Vivanco-Administracion-de-servidores/blob/master/058.png)
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
